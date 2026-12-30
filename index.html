@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>城镇燃气企业可视化检查图册 · 独立演示</title>
+<link rel="stylesheet" href="assets/css/atlas.css">
+</head>
+<body class="atlas-body">
+
+<header class="at-top">
+  <a class="at-brand" href="index.html" title="返回目录地图">
+    <span class="mk">燃</span>
+    <span><b>城镇燃气企业可视化检查图册</b><span>VISUAL INSPECTION ATLAS · 67 UNITS</span></span>
+  </a>
+  <span class="at-tag">独立演示版</span>
+  <span class="grow"></span>
+  <div class="at-search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="text" placeholder="搜索检查单元 / 部位 / 关键词，如：阀门井、软管、动火">
+    <kbd>/</kbd>
+  </div>
+  <button class="at-btn pri" id="printBtn">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>
+    打印图册
+  </button>
+</header>
+
+<div id="view"></div>
+
+<div class="at-mask" id="mask"></div>
+<aside class="at-drawer" id="drawer"></aside>
+<div class="lb" id="lb"><span class="x" onclick="Atlas.closeLb()">✕</span><img id="lbImg" alt=""><div class="cap" id="lbCap"></div></div>
+
+<script src="assets/atlas/data.js"></script>
+<script src="assets/atlas/atlas.js"></script>
+</body>
+</html>
